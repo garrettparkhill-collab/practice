@@ -1,0 +1,393 @@
+<!-- HTML and CSS practice Problem 1: Building a powerlifting meet results table -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS Practice Problem 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="page-header">HTML and CSS Practice Problem 1</h1>
+    <p><b>Goal: </b>Build a meet result table in HTML with proper 'thead', 'tbody', and 'caption'. Making the header row
+        stick when scrolling.</p>
+
+    <div class="tableFixHead">
+        <table>
+            <caption>Garrett Parkhill (OPEN) Meet Results - kg</caption>
+            <thead>
+                <tr>
+                    <th scope="col" rowspan="2">Date</th>
+                    <th scope="col" rowspan="2">Federation</th>
+                    <th scope="col" rowspan="2">Meet</th>
+                    <th scope="col" rowspan="2">Div</th>
+                    <th scope="col" rowspan="2">Class</th>
+                    <th scope="col" rowspan="2">BW</th>
+                    <th scope="colgroup" colspan="3">Squat</th>
+                    <th scope="colgroup" colspan="3">Bench</th>
+                    <th scope="colgroup" colspan="3">Deadlift</th>
+                    <th scope="col" rowspan="2">Total</th>
+                </tr>
+                <tr>
+                    <th scope="col">1</th>
+                    <th scope="col">2</th>
+                    <th scope="col">3</th>
+                    <th scope="col">1</th>
+                    <th scope="col">2</th>
+                    <th scope="col">3</th>
+                    <th scope="col">1</th>
+                    <th scope="col">2</th>
+                    <th scope="col">3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <td>03/05/2023</td>
+                <td>USAPL</td>
+                <td>Arnold Pro-Am</td>
+                <td>E</td>
+                <td>110</td>
+                <td>105.6</td>
+                <td class="miss">-345</td>
+                <td class="miss">-355</td>
+                <td class="miss">-355</td>
+                <td class="miss">-240</td>
+                <td class="make">250</td>
+                <td class="make">257.5</td>
+                <td class="make">282.5</td>
+                <td class="make">297.5</td>
+                <td class="make">307.5</td>
+                <td>DQ</td>
+                </tr>
+                <tr>
+                    <td>02/24/2024</td>
+                    <td>USAPL</td>
+                    <td>2nd Annual North Garland Classic</td>
+                    <td>R</td>
+                    <td>100</td>
+                    <td>98.9</td>
+                    <td class="make">260</td>
+                    <td class="miss">-275</td>
+                    <td class="make">275</td>
+                    <td class="make">165</td>
+                    <td class="make">175</td>
+                    <td class="miss">-182.5</td>
+                    <td class="make">275</td>
+                    <td class="make">290</td>
+                    <td class="make">300</td>
+                    <td>750</td>
+                </tr>
+                <tr>
+                    <td>09/28/2024</td>
+                    <td>PA</td>
+                    <td>Signature Series at the Legion</td>
+                    <td>R</td>
+                    <td>105</td>
+                    <td>102.1</td>
+                    <td class="make">275</td>
+                    <td class="make">290</td>
+                    <td class="make">300</td>
+                    <td class="make">175</td>
+                    <td class="make">185</td>
+                    <td class="make">190</td>
+                    <td class="make">255</td>
+                    <td class="make">275</td>
+                    <td class="make">287.5</td>
+                    <td>777.5</td>
+                </tr>
+                <tr>
+                    <td>07/12/2025</td>
+                    <td>USAPL</td>
+                    <td>Cornhusker State Games</td>
+                    <td>R</td>
+                    <td>110</td>
+                    <td>108.1</td>
+                    <td class="make">275</td>
+                    <td class="make">290</td>
+                    <td class="make">300</td>
+                    <td class="make">175</td>
+                    <td class="make">185</td>
+                    <td class="make">192.5</td>
+                    <td class="make">275</td>
+                    <td class="make">295</td>
+                    <td class="make">305</td>
+                    <td>797.5</td>
+                </tr>
+                <tr>
+                    <td>11/15/2025</td>
+                    <td>USAPL</td>
+                    <td>South Dakota State Championships</td>
+                    <td>E</td>
+                    <td>110</td>
+                    <td>105</td>
+                    <td class="make">325</td>
+                    <td class="make">350</td>
+                    <td class="miss">-365</td>
+                    <td class="make">245</td>
+                    <td class="make">255</td>
+                    <td class="miss">-260</td>
+                    <td class="make">275</td>
+                    <td class="make">300</td>
+                    <td class="miss">-310</td>
+                    <td>905</td>
+                </tr>
+                <tr>
+                    <td>07/18/2026</td>
+                    <td>USAPL</td>
+                    <td>Cornhusker State Games</td>
+                    <td>R</td>
+                    <td>100</td>
+                    <td>99.3</td>
+                    <td class="make">260</td>
+                    <td class="make">272.5</td>
+                    <td class="make">282.5</td>
+                    <td class="make">165</td>
+                    <td class="make">175</td>
+                    <td class="make">180</td>
+                    <td class="make">275</td>
+                    <td class="make">290</td>
+                    <td class="make">300</td>
+                    <td>762.5</td>
+                </tr>
+                <tr>
+                    <td>10/31/2026</td>
+                    <td>USAPL</td>
+                    <td>Squat or Treat</td>
+                    <td>R</td>
+                    <td>110</td>
+                    <td>103.3</td>
+                    <td class="make">280</td>
+                    <td class="make">295</td>
+                    <td class="make">305</td>
+                    <td class="make">175</td>
+                    <td class="make">185</td>
+                    <td class="miss">-195</td>
+                    <td class="make">265</td>
+                    <td class="make">285</td>
+                    <td class="make">300</td>
+                    <td>790</td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>Fed</td>
+                    <td>Meet Name</td>
+                    <td>R/E</td>
+                    <td>WC</td>
+                    <td>BW</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>
