@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS Practice Problem 2</title>
+    <link rel="stylesheet" href="css_practice_2.css">
+</head>
+
+<body>
+    <section id="html-practice-header">
+        <h1 id="page-header">HTML and CSS Practice Problem 2</h1>
+        <p><b>Goal</b> <br>
+            Build an athlete registration form with name, email, weight class (<code>select</code>),
+            division (radio
+            buttons), and a waiver checkbox. Every input must have a <code>'label'</code>.</p>
+    </section>
+
+    <hr>
+
+    <h1>Powerlifting Open Classic</h1>
+    <p>January 30th, 2027</p>
+    <form id="registration-form">
+
+        <h2>Athlete Registration Form</h2>
+
+        <h3>Athlete Information</h3>
+        <label for="athlete-name">Name</label>
+        <input type="text" id="athlete-name" name="athleteName" required>
+
+        <label for="athlete-email">Email</label>
+        <input type="email" id="athlete-email" name="athleteEmail" required>
+
+        <label for="athlete-id">USAPL ID Number</label>
+        <input type="text" id="athlete-id" name="athleteId" required>
+        <h3>Competition Information</h3>
+        <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="gender-female" name="gender" value="female" required>
+            <label for="gender-female">Female</label>
+
+            <input type="radio" id="gender-male" name="gender" value="male" required>
+            <label for="gender-male">Male</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Division</legend>
+            <input type="radio" id="div-equipped" name="division" value="equipped">
+            <label for="div-equipped">Equipped</label>
+
+            <input type="radio" id="div-raw" name="division" value="raw">
+            <label for="div-raw">Raw</label>
+        </fieldset>
+        <label for="athlete-weight-class">Weight Class</label>
+        <select id="athlete-weight-class" name="athlete-weight-class" required>
+            <option value="" disabled selected>Select a weight class</option>
+            <optgroup label="Women">
+            <option value="44-kg">44 kg / 97 lb</option>
+            <option value="48-kg">48 kg / 105 lb</option>
+            <option value="52-kg">52 kg / 114 lb</option>
+            <option value="56-kg">56 kg / 123 lb</option>
+            <option value="60-kg">60 kg / 132 lb</option>
+            <option value="65-kg">65 kg / 143 lb</option>
+            <option value="70-kg">70 kg / 154 lb</option>
+            <option value="75-kg">75 kg / 165 lb</option>
+            <option value="82.5-kg">82.5 kg / 181lb</option>
+            <option value="90-kg">90 kg / 198 lb</option>
+            <option value="100-kg">100 kg / 220 lb</option>
+            <option value="100+-kg">100+ kg / 220+ lb</option>
+            <optgroup label="Men">
+            <option value="52-kg">52 kg / 114 lb</option>
+            <option value="56-kg">56 kg / 123 lb</option>
+            <option value="60-kg">60 kg / 132 lb</option>
+            <option value="67.5-kg">67.5 kg / 148 lb</option>
+            <option value="75-kg">75 kg / 165 lb</option>
+            <option value="82.5-kg">82.5 kg / 181 lb</option>
+            <option value="90-kg">90 kg / 198 lb</option>
+            <option value="100-kg">100 kg / 220 lb</option>
+            <option value="110-kg">110 kg / 242 lb</option>
+            <option value="125-kg">125 kg / 275 lb</option>
+            <option value="140-kg">140 kg / 308 lb</option>
+            <option value="140+-kg">140+ kg / 308+ lb</option>
+        </select>
+
+        <section id="waiver">
+            <fieldset>
+                <legend>Waiver</legend>
+
+                <input type="checkbox" id="ath-waiver" name="waiver" value="accepted" required>
+
+                <label for="ath-waiver">You have read and accepted the conditions of the athlete waiver.</label> <br>
+                <a href="https://www.template.net/editable/57453/gym-liability-waiver">Waiver Link</a>
+            </fieldset>
+        </section>
+
+        <section class="submit-btn">
+            <button class="submit-btn" type="submit" name="submit">Submit Registration</button>
+        </section>
+
+    </form>
+</body>
+
+</html>
